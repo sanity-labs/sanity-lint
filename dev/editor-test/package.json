@@ -20,7 +20,7 @@
     "@sanity-labs/eslint-plugin": "workspace:*",
     "prettier": "^3.10.1",
     "@sanity-labs/prettier-plugin-groq": "workspace:*",
-    "sanity": "^6.24.0",
+    "sanity": "^7.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "dependencies": {
