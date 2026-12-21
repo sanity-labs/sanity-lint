@@ -188,18 +188,18 @@ snapshots:
 		"catalogs": {
 			"default": {
 				"groq-js": {
-					"specifier": "^2.0.3",
+					"specifier": "^2.0.4",
 					"version": "2.0.4",
 				},
 				"vitest": {
-					"specifier": "^5.1.1",
+					"specifier": "^5.1.2",
 					"version": "5.1.2",
 				},
 			},
 		},
 		"overrides": {
-			"vitest>vite": "^8.3.8",
-			"ws@8.19.0": "^8.23.0",
+			"vitest>vite": "^8.4.4",
+			"ws@8.19.0": "^8.23.4",
 		},
 	},
 
@@ -211,27 +211,27 @@ snapshots:
 					"version": "2.0.1",
 				},
 				"@changesets/cli": {
-					"specifier": "^3.0.3",
+					"specifier": "^3.2.0",
 					"version": "3.2.0",
 				},
 				"@cloudflare/oxlint-config": {
-					"specifier": "^0.2.0",
-					"version": "0.2.0",
+					"specifier": "^0.3.0",
+					"version": "0.3.0",
 				},
 				"@commitlint/cli": {
-					"specifier": "^21.2.4",
+					"specifier": "^21.3.0",
 					"version": "21.3.0",
 				},
 				"@commitlint/config-conventional": {
-					"specifier": "^21.2.4",
+					"specifier": "^21.3.0",
 					"version": "21.3.0",
 				},
 				"@types/node": {
-					"specifier": "^26.6.6",
+					"specifier": "^26.6.12",
 					"version": "26.6.12",
 				},
 				"@vitest/coverage-v8": {
-					"specifier": "^5.1.1",
+					"specifier": "^5.1.2",
 					"version": "5.1.2",
 				},
 				"husky": {
@@ -239,24 +239,24 @@ snapshots:
 					"version": "9.1.7",
 				},
 				"lint-staged": {
-					"specifier": "^17.6.2",
+					"specifier": "^17.7.0",
 					"version": "17.7.0",
 				},
 				"oxlint": {
-					"specifier": "^1.95.0",
+					"specifier": "^1.98.0",
 					"version": "1.98.0",
 				},
 				"prettier": {
-					"specifier": "^3.10.1",
+					"specifier": "^3.10.3",
 					"version": "3.10.3",
 				},
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"tsrs": "7.1.0",
 				"turbo": {
-					"specifier": "^2.11.13",
+					"specifier": "^2.11.17",
 					"version": "2.11.17",
 				},
 				"typescript": {
@@ -270,7 +270,7 @@ snapshots:
 		"dev/editor-test": {
 			"dependencies": {
 				"next-sanity": {
-					"specifier": "^13.5.1",
+					"specifier": "^13.5.2",
 					"version": "13.5.2",
 				},
 			},
@@ -279,19 +279,19 @@ snapshots:
 				"@sanity-labs/groq-lint": "workspace:*",
 				"@sanity-labs/prettier-plugin-groq": "workspace:*",
 				"@sanity/icons": {
-					"specifier": "^5.4.0",
+					"specifier": "^5.4.1",
 					"version": "5.4.1",
 				},
 				"@typescript-eslint/parser": {
-					"specifier": "^8.74.0",
+					"specifier": "^8.76.0",
 					"version": "8.76.0",
 				},
 				"eslint": {
-					"specifier": "^10.15.0",
+					"specifier": "^10.17.0",
 					"version": "10.17.0",
 				},
 				"prettier": {
-					"specifier": "^3.10.1",
+					"specifier": "^3.10.3",
 					"version": "3.10.3",
 				},
 				"sanity": {
@@ -310,7 +310,7 @@ snapshots:
 				"@sanity-labs/groq-lint": "workspace:*",
 				"@sanity-labs/prettier-plugin-groq": "workspace:*",
 				"prettier": {
-					"specifier": "^3.10.1",
+					"specifier": "^3.10.3",
 					"version": "3.10.3",
 				},
 				"react": {
@@ -324,7 +324,7 @@ snapshots:
 			},
 			"devDependencies": {
 				"@types/react": {
-					"specifier": "^19.3.0",
+					"specifier": "^19.3.4",
 					"version": "19.3.4",
 				},
 				"@types/react-dom": {
@@ -332,7 +332,7 @@ snapshots:
 					"version": "19.3.0",
 				},
 				"@vitejs/plugin-react": {
-					"specifier": "^6.3.0",
+					"specifier": "^6.3.1",
 					"version": "6.3.1",
 				},
 				"typescript": {
@@ -340,7 +340,7 @@ snapshots:
 					"version": "7.1.2",
 				},
 				"vite": {
-					"specifier": "^8.3.8",
+					"specifier": "^8.4.4",
 					"version": "8.4.4",
 				},
 			},
@@ -350,7 +350,7 @@ snapshots:
 			"devDependencies": {
 				"@sanity-labs/prettier-plugin-groq": "workspace:*",
 				"prettier": {
-					"specifier": "^3.10.1",
+					"specifier": "^3.10.3",
 					"version": "3.10.3",
 				},
 			},
@@ -363,7 +363,7 @@ snapshots:
 			},
 			"devDependencies": {
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"typescript": {
@@ -387,15 +387,15 @@ snapshots:
 					"version": "9.6.1",
 				},
 				"@typescript-eslint/types": {
-					"specifier": "^8.74.0",
+					"specifier": "^8.76.0",
 					"version": "8.76.0",
 				},
 				"eslint": {
-					"specifier": "^10.15.0",
+					"specifier": "^10.17.0",
 					"version": "10.17.0",
 				},
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"typescript": {
@@ -411,14 +411,14 @@ snapshots:
 				"@sanity-labs/groq-wasm": "workspace:*",
 				"@sanity-labs/lint-core": "workspace:*",
 				"@sanity/codegen": {
-					"specifier": "^8.3.4",
+					"specifier": "^8.3.6",
 					"version": "8.3.6",
 				},
 				"groq-js": "catalog:",
 			},
 			"devDependencies": {
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"typescript": {
@@ -435,7 +435,7 @@ snapshots:
 				"@sanity-labs/groq-wasm": "workspace:*",
 				"@sanity-labs/lint-core": "workspace:*",
 				"get-tsconfig": {
-					"specifier": "^4.14.3",
+					"specifier": "^4.14.8",
 					"version": "4.14.8",
 				},
 				"groq-js": "catalog:",
@@ -444,7 +444,7 @@ snapshots:
 					"version": "4.0.7",
 				},
 				"vscode-languageserver": {
-					"specifier": "^11.0.1",
+					"specifier": "^11.0.2",
 					"version": "11.0.2",
 				},
 				"vscode-languageserver-textdocument": {
@@ -458,15 +458,15 @@ snapshots:
 			},
 			"devDependencies": {
 				"@sanity-labs/groq-content-mapper": {
-					"specifier": "^0.7.6",
-					"version": "0.7.16",
+					"specifier": "^0.8.0",
+					"version": "0.8.0",
 				},
 				"@types/picomatch": {
 					"specifier": "^4.0.3",
 					"version": "4.0.3",
 				},
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"typescript": {
@@ -486,7 +486,7 @@ snapshots:
 					"version": "6.0.2",
 				},
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"typescript": {
@@ -505,11 +505,11 @@ snapshots:
 			"devDependencies": {
 				"@sanity-labs/lint-core": "workspace:*",
 				"prettier": {
-					"specifier": "^3.10.1",
+					"specifier": "^3.10.3",
 					"version": "3.10.3",
 				},
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"typescript": {
@@ -531,7 +531,7 @@ snapshots:
 					"version": "7.1.0",
 				},
 				"tsdown": {
-					"specifier": "^0.23.7",
+					"specifier": "^0.23.11",
 					"version": "0.23.11",
 				},
 				"typescript": {
@@ -2807,8 +2807,8 @@ snapshots:
 			},
 		},
 
-		"@cloudflare/oxlint-config@0.2.0": {
-			"integrity": "sha512-HENc8yIzCuIPvUyQbX47UKv2kgA26iZt1XRsrlQXayJG6cWmBNlnHXfPy7oNCghqWpTBcbFRdGwsHd1Ahe3zhw==",
+		"@cloudflare/oxlint-config@0.3.0": {
+			"integrity": "sha512-Lvfa85b0LU0RSGxsQRBKRJT4OKsYbpyrvbDjebBRlEzZHzm6BlOnCYplUD9Pj9baA10XhKbrzFCkdJaFK8E3Ww==",
 			"engines": {"node": "^22.18.0 || >=24.0.0"},
 			"peerDependencies": {
 				"eslint": {
@@ -2831,7 +2831,7 @@ snapshots:
 				},
 			},
 			"dependencies": {
-				"@nkzw/oxlint-config": "4.1.0",
+				"@nkzw/oxlint-config": "4.2.1",
 			},
 		},
 
@@ -4591,8 +4591,8 @@ snapshots:
 			},
 		},
 
-		"@nkzw/oxlint-config@4.1.0": {
-			"integrity": "sha512-uFJxSqD8LPGe+uYVh+EC9BwndUGr3h7+aHQhKcdUANNSV4c1vvRoOqqHUTlML5RnHtvABtapW1ZyY4gkz6sKOA==",
+		"@nkzw/oxlint-config@4.2.1": {
+			"integrity": "sha512-I3AV7Bq8Ix4VoOj/u4BdBQOVcpEaKQe/jl/8djZXG5KYLG6/P9/eSQADKinj5NyAL6Eo9DRvU7frJi8jx47t6w==",
 			"peerDependencies": {
 				"eslint": {
 					"version": "10.17.0",
@@ -5576,8 +5576,8 @@ snapshots:
 			"engines": {"node": ">=20.19 <22 || >=22.12"},
 		},
 
-		"@sanity-labs/groq-content-mapper@0.7.16": {
-			"integrity": "sha512-m4k7NkKqk7DRMSm9oPovR/9vwlsVgcRtUa6LTI9F8BcjjLTUeAOCLIcLgk7fyK5u4r48OkTv9AF76AWAkHzc4w==",
+		"@sanity-labs/groq-content-mapper@0.8.0": {
+			"integrity": "sha512-MRHtLltR42sZwo85lLJlEYIlFsWd3swukvfBeMKY6IpqX+/lWwEw1JyN1gxtE8T573fLR8NGt4Pn2QFYsjPh2A==",
 			"engines": {"node": "^22.18.0 || >=24.11.0"},
 			"peerDependencies": {
 				"react": {
@@ -10539,7 +10539,7 @@ snapshots:
 			"integrity": "sha512-muId7Zzn9ywDsyXgTIafTry2sV3nySZeUDe6YedVd1Hvuuep5AsIlqK+XefWpYTyJG5e503F2xIuT2lcU6rCSw==",
 			"peerDependencies": {
 				"ws": {
-					"specifier": "^8.23.0",
+					"specifier": "^8.23.4",
 					"version": "8.23.1",
 				},
 			},
@@ -13530,7 +13530,7 @@ snapshots:
 					"optional": true,
 				},
 				"vite": {
-					"specifier": "^8.3.8",
+					"specifier": "^8.4.4",
 					"version": "8.4.4",
 				},
 			},

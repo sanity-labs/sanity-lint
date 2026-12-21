@@ -43,7 +43,7 @@
     "groq-js": "catalog:"
   },
   "devDependencies": {
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.11",
     "typescript": "^7.0.2",
     "vitest": "catalog:"
   },
