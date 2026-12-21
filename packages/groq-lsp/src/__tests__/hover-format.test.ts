@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { ObjectAttribute, SchemaType, TypeNode } from 'groq-js'
+import type { ObjectAttribute, ObjectTypeNode, SchemaType, TypeNode } from 'groq-js'
 import {
   formatType,
   formatTypes,
@@ -17,7 +17,7 @@ function attribute(value: TypeNode, optional?: boolean): ObjectAttribute {
     : { type: 'objectAttribute', value }
 }
 
-function object(attributes: Record<string, ObjectAttribute>): TypeNode {
+function object(attributes: Record<string, ObjectAttribute>): ObjectTypeNode {
   return { type: 'object', attributes }
 }
 

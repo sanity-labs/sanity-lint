@@ -188,6 +188,9 @@ const functions = new Map<string, GroqFunction>([
       calls: ['image::asset'],
       file: 'groq/image.groq',
       source: 'fn image::field($image) = $image{crop, hotspot, "asset": image::asset(asset)};',
+      start: 0,
+      nameStart: 3,
+      nameEnd: 15,
     },
   ],
   [
@@ -197,6 +200,9 @@ const functions = new Map<string, GroqFunction>([
       calls: [],
       file: 'groq/image.groq',
       source: 'fn image::pick($image) = $image{crop};',
+      start: 0,
+      nameStart: 3,
+      nameEnd: 14,
     },
   ],
   [
@@ -206,6 +212,9 @@ const functions = new Map<string, GroqFunction>([
       calls: [],
       file: 'groq/image.groq',
       source: 'fn image::asset($asset) = $asset->{url, metadata{lqip, dimensions}};',
+      start: 0,
+      nameStart: 3,
+      nameEnd: 15,
     },
   ],
 ])
