@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import { parse } from 'groq-js'
-import type { ExprNode, SchemaType, TypeNode } from 'groq-js'
+import type { ExprNode, InlineTypeNode, SchemaType, TypeNode } from 'groq-js'
 import { ROOT_SCOPE, SchemaTypeResolver, nestedScope, walkScoped } from '../type-scope'
 import type { TypeScope } from '../type-scope'
 
 const str = (value?: string): TypeNode =>
   value === undefined ? { type: 'string' } : { type: 'string', value }
 const attr = (value: TypeNode) => ({ type: 'objectAttribute' as const, value })
-const inline = (name: string): TypeNode => ({ type: 'inline', name })
+const inline = (name: string): InlineTypeNode => ({ type: 'inline', name })
 
 const schema: SchemaType = [
   { type: 'type', name: 'a', value: { type: 'object', attributes: { _type: attr(str('a')) } } },

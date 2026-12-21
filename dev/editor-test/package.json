@@ -14,16 +14,16 @@
   },
   "devDependencies": {
     "@sanity-labs/groq-lint": "workspace:*",
-    "@sanity/icons": "^5.4.0",
-    "@typescript-eslint/parser": "^8.74.0",
-    "eslint": "^10.15.0",
+    "@sanity/icons": "^5.4.1",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^10.17.0",
     "@sanity-labs/eslint-plugin": "workspace:*",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "@sanity-labs/prettier-plugin-groq": "workspace:*",
     "sanity": "^7.1.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "dependencies": {
-    "next-sanity": "^13.5.1"
+    "next-sanity": "^13.5.2"
   }
 }

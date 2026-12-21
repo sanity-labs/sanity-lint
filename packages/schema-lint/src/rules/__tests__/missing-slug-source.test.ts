@@ -25,7 +25,8 @@ tester.run('missing-slug-source', missingSlugSource, {
           name: 'key',
           type: 'slug',
           options: {
-            source: (_document, { parent }) => String(parent.displayName ?? ''),
+            source: (_document, { parent }) =>
+              !Array.isArray(parent) ? String(parent.displayName ?? '') : '',
           },
         },
       ],

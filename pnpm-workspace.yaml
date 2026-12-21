@@ -6,8 +6,8 @@ allowBuilds:
   keytar: false
   sharp: false
 catalog:
-  vitest: ^5.1.1
-  groq-js: ^2.0.3
+  vitest: ^5.1.2
+  groq-js: ^2.0.4
 minimumReleaseAgeExclude:
   - '@sanity/client@8.10.1 || 8.11.0'
   - '@sanity/codegen@8.3.4'
@@ -61,7 +61,7 @@ minimumReleaseAgeExclude:
   - '@typescript-eslint/typescript-estree@8.74.0'
   - '@typescript-eslint/visitor-keys@8.74.0'
 overrides:
-  vitest>vite: ^8.3.8
-  ws@8.19.0: ^8.23.0
+  vitest>vite: ^8.4.4
+  ws@8.19.0: ^8.23.4
 lockfile:
   format: v13
