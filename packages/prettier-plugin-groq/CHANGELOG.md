@@ -1,5 +1,13 @@
 # @sanity/prettier-plugin-groq
 
+## 1.0.19
+
+### Patch Changes
+
+- Updated dependencies [9890b55]
+- Updated dependencies [82b82d2]
+  - @sanity-labs/groq-wasm@1.3.2
+
 ## 1.0.18
 
 ### Patch Changes
