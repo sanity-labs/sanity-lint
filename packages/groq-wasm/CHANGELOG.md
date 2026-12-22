@@ -1,5 +1,13 @@
 # @sanity-labs/groq-wasm
 
+## 1.3.3
+
+### Patch Changes
+
+- efd1c5d: Update Rust dependencies in `Cargo.lock`:
+
+  - `rustix` 1.1.6 -> 1.1.7
+
 ## 1.3.2
 
 ### Patch Changes
