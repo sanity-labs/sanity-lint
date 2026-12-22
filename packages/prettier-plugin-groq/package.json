@@ -1,6 +1,6 @@
 {
   "name": "@sanity-labs/prettier-plugin-groq",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "publishConfig": {
     "access": "public"
   },

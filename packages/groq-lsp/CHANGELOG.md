@@ -1,5 +1,13 @@
 # @sanity/groq-lsp
 
+## 1.4.9
+
+### Patch Changes
+
+- Updated dependencies [efd1c5d]
+  - @sanity-labs/groq-wasm@1.3.3
+  - @sanity-labs/groq-lint@1.4.3
+
 ## 1.4.8
 
 ### Patch Changes
