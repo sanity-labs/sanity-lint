@@ -15,7 +15,7 @@
   "devDependencies": {
     "@sanity-labs/groq-lint": "workspace:*",
     "@sanity/icons": "^5.4.1",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^10.17.0",
     "@sanity-labs/eslint-plugin": "workspace:*",
     "prettier": "^3.10.3",
