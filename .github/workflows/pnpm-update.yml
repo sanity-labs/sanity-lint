@@ -30,6 +30,8 @@ jobs:
           private-key: ${{ secrets.ECOSPARK_APP_PRIVATE_KEY }}
           permission-contents: write
           permission-pull-requests: write
+          # `pnpm format` can rewrite workflow files, and pushing those needs `workflows` permission.
+          permission-workflows: write
 
       - uses: actions/checkout@v7
         with:
