@@ -1,5 +1,17 @@
 # @sanity-labs/groq-wasm
 
+## 1.3.5
+
+### Patch Changes
+
+- 8f02a6c: Update Rust dependencies in `Cargo.lock`:
+
+  - `bitflags` 2.13.2 -> 2.13.3
+  - `proc-macro2` 1.0.107 -> 1.0.113
+  - `syn` 3.0.10 -> 3.0.12
+  - `thiserror` 2.0.21 -> 2.0.27
+  - `thiserror-impl` 2.0.21 -> 2.0.27
+
 ## 1.3.4
 
 ### Patch Changes
