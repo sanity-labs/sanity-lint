@@ -1,0 +1,76 @@
+# Complements Renovate (see renovate.yml), it does not replace it: this keeps a single PR open with
+# everything `pnpm update` can move within the ranges declared in package.json, plus a refreshed lockfile.
+name: pnpm update
+
+on:
+  schedule:
+    - cron: '0 5 * * 1-5' # Weekdays at 05:00 UTC (06:00 Europe/Oslo in winter)
+  workflow_dispatch:
+    inputs:
+      allow-immature-versions:
+        description: >-
+          Allow versions younger than the minimum release age. The update PR then adds
+          minimumReleaseAgeExclude entries that need human review, because the minimum release age
+          gate protects against supply-chain worm attacks.
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    name: Update dependencies
+    if: github.repository == 'sanity-labs/sanity-lint' # Don't run on forks
+    runs-on: ubuntu-latest
+    env:
+      # The install runs `prepare`, which would otherwise enable the git hooks for the action's commit and push
+      HUSKY: '0'
+    steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          app-id: ${{ secrets.ECOSPARK_APP_ID }}
+          private-key: ${{ secrets.ECOSPARK_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '26.15.1'
+          cache: 'pnpm'
+
+      - name: Update dependencies
+        uses: pnpm/update@5bd0720faaf9d3a74c4f8363b069a602a532ac4b # v0.1.1
+        env:
+          # Without an explicit minimumReleaseAge, pnpm is only strict when told to be. Non-strict runs
+          # record required immature versions as minimumReleaseAgeExclude entries in the update PR.
+          PNPM_CONFIG_MINIMUM_RELEASE_AGE_STRICT: ${{ github.event_name == 'workflow_dispatch' && inputs.allow-immature-versions == true && 'false' || 'true' }}
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          update-deps: ranges
+          changesets: true
+          commit-message: 'chore(deps): update dependencies (pnpm update)'
+          pr-title: 'chore(deps): update dependencies (pnpm update)'
+          # Failures only warn, so the PR still opens and its CI shows what needs a manual fix.
+          # The build comes first because Prettier loads the workspace's own GROQ plugin from dist.
+          # Workflow files are restored last: the token has no `workflows` permission, so GitHub would
+          # reject the whole push if a Prettier bump reformatted one.
+          post-update: |
+            pnpm build || echo "::warning::pnpm build failed after updating dependencies"
+            pnpm lint:fix || echo "::warning::pnpm lint:fix left problems that need a manual fix"
+            pnpm format || echo "::warning::pnpm format failed after updating dependencies"
+            git restore .github/workflows
