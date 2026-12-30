@@ -52,7 +52,6 @@ export async function formatQuery(
     formatted = formatGroq(query.query, options)
   } catch (error) {
     if (!(error instanceof WasmError && error.code === 'PARSE_ERROR')) {
-      // oxlint-disable-next-line no-console -- stderr is the language server's log channel
       console.error('Formatting failed:', error)
     }
     return []

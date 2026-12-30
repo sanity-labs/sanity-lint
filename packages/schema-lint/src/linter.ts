@@ -89,7 +89,6 @@ export function lint(
       rule.check(schema, context)
     } catch (error) {
       // Don't let one rule crash the whole linter
-      // oxlint-disable-next-line no-console -- the linter has no logger; a throwing rule must not stop the others
       console.error(`Rule ${rule.id} threw an error:`, error)
     }
 

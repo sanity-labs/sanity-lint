@@ -61,8 +61,37 @@ minimumReleaseAgeExclude:
   - '@typescript-eslint/typescript-estree@8.74.0 || 8.77.0'
   - '@typescript-eslint/visitor-keys@8.74.0 || 8.77.0'
   - '@vitejs/plugin-react@6.4.0'
+  - '@aws-sdk/client-lambda'
+  - '@aws-sdk/core'
+  - '@aws-sdk/credential-provider-env'
+  - '@aws-sdk/credential-provider-http'
+  - '@aws-sdk/credential-provider-ini'
+  - '@aws-sdk/credential-provider-login'
+  - '@aws-sdk/credential-provider-node'
+  - '@aws-sdk/credential-provider-process'
+  - '@aws-sdk/credential-provider-sso'
+  - '@aws-sdk/credential-provider-web-identity'
+  - '@aws-sdk/nested-clients'
+  - '@aws-sdk/signature-v4-multi-region'
+  - '@aws-sdk/token-providers'
+  - '@aws-sdk/xml-builder'
+  - '@sanity/migrate'
+  - '@sentry/browser'
+  - '@sentry/browser-utils'
+  - '@sentry/core'
+  - '@sentry/feedback'
+  - '@sentry/react'
+  - '@sentry/replay'
+  - '@sentry/replay-canvas'
+  - electron-to-chromium
+  - framer-motion
+  - json-schema-traverse
+  - minimatch
+  - motion
+  - motion-dom
+  - motion-utils
 overrides:
-  vitest>vite: ^8.4.5
+  vitest>vite: ^8.4.6
   ws@8.19.0: ^8.23.4
 lockfile:
   format: v13
