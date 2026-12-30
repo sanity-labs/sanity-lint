@@ -78,7 +78,8 @@ jobs:
             git restore .github/workflows
 
       # The action has no outputs, so find its PR by branch. `--head` also matches branches in forks,
-      # which must never get auto-merge.
+      # which must never get auto-merge. Later runs reuse this PR, and `gh pr merge --auto` fails
+      # once auto-merge is already enabled, so only enable it when it is still off.
       - name: Enable automerge on Pull Request
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
@@ -87,6 +88,10 @@ jobs:
           PR_NUMBER=$(gh pr list --head "$UPDATE_BRANCH" --state open --json number,isCrossRepository --jq '[.[] | select(.isCrossRepository | not)][0].number // empty')
           if [ -z "$PR_NUMBER" ]; then
             echo "No open update PR."
+            exit 0
+          fi
+          if [ "$(gh pr view "$PR_NUMBER" --json autoMergeRequest --jq '.autoMergeRequest != null')" = "true" ]; then
+            echo "Auto-merge already enabled on #$PR_NUMBER."
             exit 0
           fi
           gh pr merge --squash --auto "$PR_NUMBER"
