@@ -194,7 +194,6 @@ export class SchemaLoader {
       })
     } catch (error) {
       // Watching may fail on some file systems
-      // oxlint-disable-next-line no-console -- stderr is the language server's log channel
       console.error(`Failed to watch schema file: ${error}`)
     }
   }

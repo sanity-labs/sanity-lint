@@ -13,13 +13,4 @@ export default defineConfig({
     'packages/groq-wasm/wasm',
     'packages/groq-wasm/rust/target',
   ],
-  overrides: [
-    {
-      files: ['packages/groq-lint/src/cli.ts'],
-      rules: {
-        // The CLI reports findings on stdout and stderr.
-        'no-console': 'off',
-      },
-    },
-  ],
 })
