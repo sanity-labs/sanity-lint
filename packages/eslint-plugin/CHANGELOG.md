@@ -1,5 +1,11 @@
 # eslint-plugin-sanity
 
+## 1.1.13
+
+### Patch Changes
+
+- @sanity-labs/groq-lint@1.4.5
+
 ## 1.1.12
 
 ### Patch Changes
