@@ -31,7 +31,6 @@ jobs:
     env:
       # The install runs `prepare`, which would otherwise enable the git hooks for the action's commit and push
       HUSKY: '0'
-      UPDATE_BRANCH: chore/update-dependencies
     steps:
       - uses: actions/create-github-app-token@v3
         id: app-token
@@ -62,7 +61,6 @@ jobs:
           PNPM_CONFIG_MINIMUM_RELEASE_AGE_STRICT: ${{ github.event_name == 'workflow_dispatch' && inputs.allow-immature-versions == true && 'false' || 'true' }}
         with:
           token: ${{ steps.app-token.outputs.token }}
-          branch: ${{ env.UPDATE_BRANCH }}
           update-deps: ranges
           changesets: true
           commit-message: 'chore(deps): update dependencies (pnpm update)'
@@ -76,17 +74,3 @@ jobs:
             pnpm lint:fix || echo "::warning::pnpm lint:fix left problems that need a manual fix"
             pnpm format || echo "::warning::pnpm format failed after updating dependencies"
             git restore .github/workflows
-
-      # The action has no outputs, so find its PR by branch. `--head` also matches branches in forks,
-      # which must never get auto-merge. A PR reused from an earlier run may already have it.
-      - name: Enable automerge on Pull Request
-        env:
-          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
-          GH_REPO: ${{ github.repository }}
-        run: |
-          PR_NUMBER=$(gh pr list --head "$UPDATE_BRANCH" --state open --json number,isCrossRepository,autoMergeRequest --jq '[.[] | select((.isCrossRepository or .autoMergeRequest) | not)][0].number // empty')
-          if [ -z "$PR_NUMBER" ]; then
-            echo "No open update PR without auto-merge."
-            exit 0
-          fi
-          gh pr merge --squash --auto "$PR_NUMBER"
