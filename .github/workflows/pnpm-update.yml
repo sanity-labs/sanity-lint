@@ -54,7 +54,10 @@ jobs:
           pr-title: 'chore(deps): update dependencies (pnpm update)'
           # Failures only warn, so the PR still opens and its CI shows what needs a manual fix.
           # The build comes first because Prettier loads the workspace's own GROQ plugin from dist.
+          # Workflow files are restored last: the token has no `workflows` permission, so GitHub would
+          # reject the whole push if a Prettier bump reformatted one.
           post-update: |
             pnpm build || echo "::warning::pnpm build failed after updating dependencies"
             pnpm lint:fix || echo "::warning::pnpm lint:fix left problems that need a manual fix"
             pnpm format || echo "::warning::pnpm format failed after updating dependencies"
+            git restore .github/workflows
